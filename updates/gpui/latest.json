@@ -1,0 +1,12 @@
+{
+  "version": "4.0.0",
+  "notes": "Improver 4.0.0 for Apple Silicon Macs running macOS 12.2 or later.\n\nUpdater archive signed with the Improver updater key. The macOS app is ad-hoc signed and unnotarized. For a first installation, copy Improver.app from the DMG to /Applications and approve it in macOS Privacy & Security if prompted. \n",
+  "pub_date": "2026-12-08T18:43:12Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://github.com/dmytr0x/homebrew-tap/releases/download/v4.0.0/Improver.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHJzaWduIHNlY3JldCBrZXkKUlVRUDRoSStuSDRRQXVydVI2SEQ3d0RGRWN2dnBXa1luaDd6NjFIR0g5SjRTVHRKUXpDRXZJUkRIWVhWOFJMK1djaDBCWWxudC9FS3ZQWEgweHY3bG00ZjRmN285L0s4S2dZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzU1Mzg5CjVERFRRUmZKb0hYS1l0bktoWVZrRk1Vd0VqbytDc3M4Qzd5M1hHUWh0bEhTMkNZUXBsL2k4SUkycExGMFY4ZFhsZHlFWVZ2MDMwVThMM1M5RVdMVkFRPT0K",
+      "minimum_system_version": "12.2"
+    }
+  }
+}
