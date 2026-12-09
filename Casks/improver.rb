@@ -1,6 +1,6 @@
 cask "improver" do
-  version "3.6.0"
-  sha256 "345b4a350177d991c2cddf57e3f221496c88990ab5072dcb7152d6a52890012f"
+  version "4.0.0"
+  sha256 "1105b3cf44e47466426ecfd2ffb2f0be93eefccfbeab141ab985b7bb61b3fc6c"
 
   url "https://github.com/dmytr0x/homebrew-tap/releases/download/v#{version}/Improver_#{version}_aarch64.dmg"
   name "Improver"
@@ -9,8 +9,9 @@ cask "improver" do
 
   auto_updates true
   depends_on arch: :arm64
-  # The bundle's macOS 11 minimum matches the first Apple Silicon macOS release.
-  depends_on :macos
+  # The app requires macOS 12.2 or later.
+  below_minimum_macos = OS.mac? && MacOS.full_version < "12.2"
+  depends_on macos: (below_minimum_macos ? :ventura : :monterey)
 
   app "Improver.app"
 end
