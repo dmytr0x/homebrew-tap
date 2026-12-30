@@ -1,6 +1,6 @@
 cask "improver" do
-  version "4.1.0"
-  sha256 "1ea52eae486cd2b4eb280fec302962b9157b7e35d0d9357a51b24f531617644d"
+  version "5.0.0"
+  sha256 "f9c78d4fbcfad90bf5a72725943e3a1d09c1b8193dc11eae1f6bb43ac2021190"
 
   url "https://github.com/dmytr0x/homebrew-tap/releases/download/v#{version}/Improver_#{version}_aarch64.dmg"
   name "Improver"
