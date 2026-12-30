@@ -1,12 +1,17 @@
 {
-  "version": "4.1.0",
-  "notes": "Improver 4.1.0 for Apple Silicon Macs running macOS 12.2 or later.\n\nUpdater archive signed with the Improver updater key. The macOS app is ad-hoc signed and unnotarized. For a first installation, copy Improver.app from the DMG to /Applications and approve it in macOS Privacy & Security if prompted. \n",
-  "pub_date": "2026-12-27T23:55:42Z",
+  "version": "5.0.0",
+  "notes": "Improver 5.0.0 for Apple Silicon Macs running macOS 12.2 or later, and for PCs running Windows 11 or Windows 10 22H2.\n\nUpdates are signed with the Improver updater key. The macOS app is ad-hoc signed and unnotarized. For a first installation, copy Improver.app from the DMG to /Applications and approve it in macOS Privacy & Security if prompted. \n\nThe Windows installer has no Authenticode signature. If SmartScreen warns you, choose More info, then Run anyway.\n",
+  "pub_date": "2026-12-30T18:16:48Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/dmytr0x/homebrew-tap/releases/download/v4.1.0/Improver.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHJzaWduIHNlY3JldCBrZXkKUlVRUDRoSStuSDRRQW9yVW42NUdhMUFCRTFqUHkwS2xyYUF1NHV3ZndGSGZjNXJiZzQvYnVuSHFHK01JU2R5ejQ0KzB6YXpMeTMrR2RZTlRxVzFoY1dBOVRUOXZDRyt5V1FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDE1NzM3CjZhWUMrM2FUT2grM3Irdk9qV3FxWkJKeXhocngvdXlYbUZXWVIwZjhHYitmQXdvdXY5bXhzRGJtZUt5NHoyMXpVQzhHa2djS29Uam9qMldpMVZ2ekJRPT0K",
+      "url": "https://github.com/dmytr0x/homebrew-tap/releases/download/v5.0.0/Improver.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHJzaWduIHNlY3JldCBrZXkKUlVRUDRoSStuSDRRQWxhUEhFZmZLQkZrK1NzeGNIcnRTaDFjUHc2UTk5bHdXc1dMaG96R2ZqNkNFc0Jva2NrRUJHNGU4bi9saGdyajVXUy9NaHltRlZrbjIwV1JaQkN5NVFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjU0NjA0CkVGQXVOdW9FM3R5dWMzTU5xc0wvcllRaFRDMTZwNzhPZXZISFpuNHBlZ3lOTElZOWhQMGg4K0RNclZnU2dCV1l2YWhTRE84bjBneDhiNGtxeWk1Z0RRPT0K",
       "minimum_system_version": "12.2"
+    },
+    "windows-x86_64": {
+      "url": "https://github.com/dmytr0x/homebrew-tap/releases/download/v5.0.0/Improver_5.0.0_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHJzaWduIHNlY3JldCBrZXkKUlVRUDRoSStuSDRRQXJONFo4cklBNjVKeFZwZHBnMlV4dUt6Ky9mMlpXRWhUcnd1N2VWVjY3VzNwL2NVelhrRDdMb2NQenFEWGRkWVppVXlTUGt1Sy84YnNBTzZJZUhRNUFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjU0NjA0Cmc3cnZQR3Nvc3ZyS0YyWTVYbkJrRm1MRVZXTFlYcEF0cHlYZE9kd3c4REd0djF1c2hQb3k0VzQ0VHZwS0JUUFkvTnFpd0RLZmFqRWN6aXNPaE9IZ0JBPT0K",
+      "minimum_system_version": "10.0.19045"
     }
   }
 }
